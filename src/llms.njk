@@ -26,7 +26,7 @@ eleventyExcludeFromCollections: true
 {% endfor %}{% if hours.note %}- {{ hours.note | safe }}
 {% endif %}
 ## Menu
-Prices are as listed on the online ordering menu; in-store prices may differ.
+Prices on the menu are cash prices.
 {% for tab in [menu.food, menu.drinks] %}{% for c in tab %}
 ### {{ c.category | safe }}
 {% for i in c.items %}- {{ i.name | safe }}{% if i.price %} (${{ i.price | fixed2 }}){% endif %}{% if i.description %}: {{ i.description | safe }}{% endif %}

@@ -7,7 +7,7 @@
   "meat_free_label": "Meat-free food",
   "search_placeholder": "Search the menu",
   "no_results": "Nothing matches yet. Try another word.",
-  "footnote": "Guest favorite. Meat-free is a guide, so ask us about ingredients and allergens. Prices as listed on the online menu. In-store prices may differ.",
+  "footnote": "Guest favorite. Meat-free is a guide, so ask us about ingredients and allergens. Prices on the menu are cash prices. Most drinks are available hot or iced.",
   "favorites_show": false,
   "favorites_heading": "House favorites",
   "favorites": [
@@ -37,60 +37,204 @@
       "category": "Toast & bowls",
       "items": [
         {
-          "name": "Avocado Toast",
-          "price": 9.83,
-          "description": "Focaccia toast with avocado & house salad.",
-          "favorite": true,
-          "contains_meat": false
-        },
-        {
-          "name": "Prosciutto Egg Toast",
-          "price": 14.48,
-          "description": "",
-          "favorite": false,
-          "contains_meat": true
-        },
-        {
-          "name": "Goat Cheese Toast",
-          "price": 12.41,
-          "description": "Focaccia, eggs, goat cheese, olives & house salad.",
-          "favorite": true,
-          "contains_meat": false
-        },
-        {
           "name": "Granola Bowl",
-          "price": 10.34,
-          "description": "Vanilla Greek yogurt, berries, granola, honey.",
+          "price": 9.99,
+          "description": "Vanilla yogurt, banana, berries, granola, honey, crushed pistachio.",
           "favorite": false,
           "contains_meat": false
         },
         {
           "name": "Acai Bowl",
-          "price": 15.01,
-          "description": "",
+          "price": 14.5,
+          "description": "Acai, banana, berries, granola, honey, crushed pistachio.",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
+          "name": "Avocado Toast",
+          "price": 9.5,
+          "description": "Focaccia toast, avocado, house salad. Add egg 2.50 or smoked salmon 4.00.",
+          "favorite": true,
+          "contains_meat": false
+        },
+        {
+          "name": "Prosciutto & Egg Toast",
+          "price": 13.99,
+          "description": "Prosciutto, parmesan, scrambled eggs, house salad.",
+          "favorite": false,
+          "contains_meat": true
+        },
+        {
+          "name": "Goat Cheese Toast",
+          "price": 11.99,
+          "description": "Focaccia, eggs, goat cheese, olives, house salad.",
+          "favorite": true,
+          "contains_meat": false
+        },
+        {
+          "name": "Tim’s French Toast",
+          "price": 14.0,
+          "description": "Brioche, berries, vanilla mascarpone, caramel. Add gelato 2.00.",
           "favorite": false,
           "contains_meat": false
         },
         {
           "name": "Ham, Egg & Cheese Croissant",
-          "price": 12.41,
+          "price": 11.99,
           "description": "Served with house salad.",
           "favorite": false,
           "contains_meat": true
         },
         {
-          "name": "Tim’s French Toast",
-          "price": 14.49,
-          "description": "",
+          "name": "Breakfast Formula",
+          "price": 16.0,
+          "description": "Hot or iced drink, orange juice, scrambled eggs, toasted focaccia with butter & jam.",
+          "favorite": false,
+          "contains_meat": false
+        }
+      ],
+      "compact": false
+    },
+    {
+      "category": "Focaccia sandwiches & wraps",
+      "items": [
+        {
+          "name": "Milo’s Morning Bite",
+          "price": 12.99,
+          "description": "Toasted focaccia, smashed avocado, smashed boiled eggs, goat cheese, spring mix.",
           "favorite": false,
           "contains_meat": false
         },
         {
-          "name": "Breakfast Formula",
-          "price": 16.56,
-          "description": "",
+          "name": "Chicken Caprese",
+          "price": 16.99,
+          "description": "Breaded chicken, fresh mozzarella, tomatoes, arugula, house-made pesto, balsamic glaze.",
           "favorite": false,
           "contains_meat": true
+        },
+        {
+          "name": "Schnitzel Focaccia",
+          "price": 16.99,
+          "description": "Chicken schnitzel, gruyere, yuzu slaw, spicy mayo.",
+          "favorite": false,
+          "contains_meat": true
+        },
+        {
+          "name": "Caesar Wrap",
+          "price": 15.5,
+          "description": "Breaded chicken, lettuce, house made Caesar sauce, parmesan.",
+          "favorite": false,
+          "contains_meat": true
+        },
+        {
+          "name": "Veggie Focaccia",
+          "price": 14.99,
+          "description": "Vegan. Roasted eggplant, zucchini, peppers, arugula, sun-dried tomatoes, olives, homemade hummus, vegan mayo.",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
+          "name": "Mortadella Focaccia",
+          "price": 14.99,
+          "description": "Italian mortadella, stracciatella, Dijon mustard, green olives, cornichons, crushed pistachios, arugula, honey.",
+          "favorite": false,
+          "contains_meat": true
+        },
+        {
+          "name": "Prosciutto Focaccia",
+          "price": 16.99,
+          "description": "Prosciutto (Italian cured ham), buffalo mozzarella, arugula, tomatoes, parmesan, homemade pesto.",
+          "favorite": false,
+          "contains_meat": true
+        },
+        {
+          "name": "Salami Focaccia",
+          "price": 15.99,
+          "description": "Salami, harissa, gruyere, pepper spread, arugula, roasted peppers, pickled onion.",
+          "favorite": true,
+          "contains_meat": true
+        },
+        {
+          "name": "Smoked Salmon Egg Focaccia",
+          "price": 16.99,
+          "description": "Dill cream cheese, smoked salmon, eggs, avocado, arugula.",
+          "favorite": false,
+          "contains_meat": true
+        }
+      ],
+      "compact": false
+    },
+    {
+      "category": "Savory crepes",
+      "items": [
+        {
+          "name": "Ham, Egg & Cheese",
+          "price": 12.99,
+          "description": "Bechamel, gruyere.",
+          "favorite": false,
+          "contains_meat": true
+        },
+        {
+          "name": "Smoked Salmon & Egg",
+          "price": 14.99,
+          "description": "Dill cream cheese, smoked salmon, eggs, gruyere.",
+          "favorite": false,
+          "contains_meat": true
+        },
+        {
+          "name": "Mediterranean Egg & Feta",
+          "price": 15.99,
+          "description": "Spinach, sundried tomatoes, cherry tomatoes, kalamata olives, feta, yogurt sauce.",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
+          "name": "Mushroom & Leeks",
+          "price": 15.5,
+          "description": "Sauteed mushrooms, leeks, creamy sauce, parmesan. Add chicken 4.00 or egg 2.50.",
+          "favorite": true,
+          "contains_meat": false
+        },
+        {
+          "name": "Chicken & Creamy Brie",
+          "price": 16.5,
+          "description": "Creamy chicken, caramelized onions, brie, arugula, mustard aioli drizzle.",
+          "favorite": true,
+          "contains_meat": true
+        }
+      ],
+      "compact": false
+    },
+    {
+      "category": "Sweet crepes",
+      "items": [
+        {
+          "name": "Nutella or Peanut Butter Crepe",
+          "price": 10.0,
+          "description": "Add banana or strawberries 2.00, or both 3.00.",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
+          "name": "Salted Caramel",
+          "price": 13.0,
+          "description": "Vanilla mascarpone, salted caramel, streusel.",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
+          "name": "Blueberry Cream Cheese",
+          "price": 15.0,
+          "description": "Blueberries, cream cheese, blueberry sauce drizzle.",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
+          "name": "Strawberry Matcha",
+          "price": 15.0,
+          "description": "Vanilla mascarpone, strawberries, honey, crushed pistachios.",
+          "favorite": false,
+          "contains_meat": false
         }
       ],
       "compact": false
@@ -99,30 +243,23 @@
       "category": "Salads",
       "items": [
         {
-          "name": "Burrata Salad",
-          "price": 17.58,
-          "description": "Spring mix, cherry tomatoes, strawberries, walnuts, balsamic dressing.",
-          "favorite": false,
-          "contains_meat": false
-        },
-        {
           "name": "Mediterranean Chicken Salad",
-          "price": 17.58,
-          "description": "Mixed greens, chicken, olives, cucumbers, feta, lemon vinaigrette.",
+          "price": 16.99,
+          "description": "Breaded chicken, mixed greens, olives, cucumbers, feta, cherry tomatoes, lemon vinaigrette.",
           "favorite": true,
           "contains_meat": true
         },
         {
           "name": "Prosciutto Salad",
-          "price": 16.55,
-          "description": "Arugula, cherry tomatoes, parmesan, mozzarella, pesto.",
+          "price": 15.99,
+          "description": "Arugula, cherry tomatoes, parmesan, mozzarella, homemade pesto.",
           "favorite": true,
           "contains_meat": true
         },
         {
-          "name": "Side Salad",
-          "price": 4.14,
-          "description": "",
+          "name": "Burrata Salad",
+          "price": 16.99,
+          "description": "Spring mix, cherry tomatoes, strawberries, walnuts, balsamic dressing. Add avocado 2.50, chicken 4.00 or boiled egg 2.25.",
           "favorite": false,
           "contains_meat": false
         }
@@ -130,54 +267,40 @@
       "compact": false
     },
     {
-      "category": "Focaccia",
+      "category": "Sides",
       "items": [
         {
-          "name": "Mortadella Focaccia",
-          "price": 15.51,
-          "description": "Pepper mortadella, stracciatella, Dijon mustard, green olives, cornichons, crushed pistachio, honey.",
-          "favorite": false,
-          "contains_meat": true
-        },
-        {
-          "name": "Milo’s Morning Bite",
-          "price": 13.44,
+          "name": "House Salad",
+          "price": 4.5,
           "description": "",
           "favorite": false,
-          "contains_meat": true
+          "contains_meat": false
         },
         {
-          "name": "Prosciutto Focaccia",
-          "price": 17.58,
-          "description": "Buffalo mozzarella, arugula, tomatoes, parmesan, pesto.",
+          "name": "Scrambled Eggs",
+          "price": 4.0,
+          "description": "Gluten free.",
           "favorite": false,
-          "contains_meat": true
+          "contains_meat": false
         },
         {
-          "name": "Salami Focaccia",
-          "price": 16.55,
-          "description": "Salami, harissa, gruyere, pepper spread, arugula, roasted peppers, pickled onion.",
-          "favorite": true,
-          "contains_meat": true
-        },
-        {
-          "name": "Schnitzel Focaccia",
-          "price": 17.58,
-          "description": "Chicken schnitzel, gruyere, yuzu slaw, spicy mayo.",
+          "name": "Fruit Cup",
+          "price": 5.99,
+          "description": "Gluten free.",
           "favorite": false,
-          "contains_meat": true
+          "contains_meat": false
         },
         {
-          "name": "Smoked Salmon Egg Focaccia",
-          "price": 17.58,
-          "description": "Dill-chive cream cheese, smoked salmon, eggs, avocado, arugula.",
+          "name": "Toasted Focaccia with Butter & Jam",
+          "price": 4.0,
+          "description": "",
           "favorite": false,
-          "contains_meat": true
+          "contains_meat": false
         },
         {
-          "name": "Veggie Focaccia",
-          "price": 15.51,
-          "description": "Basil hummus, arugula, sauteed eggplant, zucchini and peppers, sundried tomatoes, green olives, vegan mayo.",
+          "name": "House Made Hummus",
+          "price": 7.0,
+          "description": "With toasted focaccia.",
           "favorite": false,
           "contains_meat": false
         }
@@ -185,75 +308,120 @@
       "compact": false
     },
     {
-      "category": "Crepes",
+      "category": "Add-ons",
       "items": [
         {
-          "name": "Mushroom & Leeks",
-          "price": 16.04,
-          "description": "",
-          "favorite": true,
-          "contains_meat": false
-        },
-        {
-          "name": "Ham, Egg, Cheese & Bechamel",
-          "price": 13.44,
-          "description": "",
-          "favorite": false,
-          "contains_meat": true
-        },
-        {
-          "name": "Chicken & Creamy Brie",
-          "price": 17.08,
-          "description": "",
-          "favorite": true,
-          "contains_meat": true
-        },
-        {
-          "name": "Mediterranean Egg & Feta",
-          "price": 16.55,
+          "name": "Gelato on any crepe",
+          "price": 2.0,
           "description": "",
           "favorite": false,
           "contains_meat": false
         },
         {
-          "name": "Smoked Salmon Crepe",
-          "price": 15.51,
-          "description": "",
-          "favorite": false,
-          "contains_meat": true
-        },
-        {
-          "name": "Blueberry Cream Cheese",
-          "price": 15.52,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false
-        },
-        {
-          "name": "Strawberry Matcha",
-          "price": 15.52,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false
-        },
-        {
-          "name": "Nutella or Peanut Butter Crepe",
-          "price": 10.35,
+          "name": "Gluten free wrap or English muffin",
+          "price": 1.0,
           "description": "",
           "favorite": false,
           "contains_meat": false
         }
       ],
-      "compact": false
+      "compact": true
     }
   ],
   "drinks": [
     {
+      "category": "Coffee",
+      "items": [
+        {
+          "name": "Batch Brew",
+          "price": 3.5,
+          "description": "Refill 1.50.",
+          "favorite": false,
+          "contains_meat": false,
+          "layers": [
+            {
+              "layer": "coffee",
+              "parts": 1
+            }
+          ]
+        },
+        {
+          "name": "Cafe au Lait",
+          "price": 4.2,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false,
+          "layers": [
+            {
+              "layer": "coffee",
+              "parts": 1
+            },
+            {
+              "layer": "milk",
+              "parts": 1
+            }
+          ]
+        },
+        {
+          "name": "Cold Brew",
+          "price": 5.0,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false,
+          "layers": [
+            {
+              "layer": "ice",
+              "parts": 1
+            },
+            {
+              "layer": "coldbrew",
+              "parts": 3
+            }
+          ]
+        },
+        {
+          "name": "Vanilla Cream Cold Brew",
+          "price": 6.5,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false,
+          "layers": [
+            {
+              "layer": "ice",
+              "parts": 1
+            },
+            {
+              "layer": "coldbrew",
+              "parts": 3
+            },
+            {
+              "layer": "cream",
+              "parts": 1
+            }
+          ]
+        }
+      ],
+      "compact": false
+    },
+    {
       "category": "Espresso",
       "items": [
         {
+          "name": "Espresso",
+          "price": 3.5,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false,
+          "layers": [
+            {
+              "layer": "espresso",
+              "parts": 1
+            }
+          ]
+        },
+        {
           "name": "Americano",
-          "price": 4.14,
+          "price": 4.0,
           "description": "",
           "favorite": false,
           "contains_meat": false,
@@ -270,8 +438,8 @@
         },
         {
           "name": "Cortado",
-          "price": 4.55,
-          "description": "Equal parts espresso and steamed milk.",
+          "price": 4.4,
+          "description": "",
           "favorite": false,
           "contains_meat": false,
           "layers": [
@@ -286,25 +454,8 @@
           ]
         },
         {
-          "name": "Affogato",
-          "price": 5.17,
-          "description": "A scoop of gelato drowned in hot espresso.",
-          "favorite": false,
-          "contains_meat": false,
-          "layers": [
-            {
-              "layer": "gelato",
-              "parts": 2
-            },
-            {
-              "layer": "espresso",
-              "parts": 1
-            }
-          ]
-        },
-        {
           "name": "Cappuccino",
-          "price": 5.18,
+          "price": 5.0,
           "description": "",
           "favorite": false,
           "contains_meat": false,
@@ -325,7 +476,7 @@
         },
         {
           "name": "Latte",
-          "price": 5.69,
+          "price": 5.5,
           "description": "",
           "favorite": false,
           "contains_meat": false,
@@ -345,9 +496,26 @@
           ]
         },
         {
+          "name": "Flat White",
+          "price": 5.0,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false,
+          "layers": [
+            {
+              "layer": "espresso",
+              "parts": 1
+            },
+            {
+              "layer": "milk",
+              "parts": 2
+            }
+          ]
+        },
+        {
           "name": "Espresso Tonic",
-          "price": 5.69,
-          "description": "Espresso poured over tonic and ice.",
+          "price": 5.5,
+          "description": "",
           "favorite": false,
           "contains_meat": false,
           "layers": [
@@ -366,8 +534,15 @@
           ]
         },
         {
+          "name": "Shaken Espresso",
+          "price": 5.5,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
           "name": "Mocha",
-          "price": 6.73,
+          "price": 6.5,
           "description": "",
           "favorite": false,
           "contains_meat": false,
@@ -394,69 +569,12 @@
       "compact": false
     },
     {
-      "category": "Coffee",
-      "items": [
-        {
-          "name": "Batch Brew",
-          "price": null,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false,
-          "layers": [
-            {
-              "layer": "coffee",
-              "parts": 1
-            }
-          ]
-        },
-        {
-          "name": "Cold Brew",
-          "price": 5.18,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false,
-          "layers": [
-            {
-              "layer": "ice",
-              "parts": 1
-            },
-            {
-              "layer": "coldbrew",
-              "parts": 3
-            }
-          ]
-        },
-        {
-          "name": "Vanilla Cream Cold Brew",
-          "price": 6.73,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false,
-          "layers": [
-            {
-              "layer": "ice",
-              "parts": 1
-            },
-            {
-              "layer": "coldbrew",
-              "parts": 3
-            },
-            {
-              "layer": "cream",
-              "parts": 1
-            }
-          ]
-        }
-      ],
-      "compact": false
-    },
-    {
       "category": "Specialty lattes",
       "items": [
         {
-          "name": "Hazelnut Brown Sugar Latte",
-          "price": 6.73,
-          "description": "Espresso and steamed milk with hazelnut and brown sugar.",
+          "name": "Vanilla Bean Latte",
+          "price": 6.5,
+          "description": "",
           "favorite": false,
           "contains_meat": false,
           "layers": [
@@ -480,8 +598,33 @@
         },
         {
           "name": "Lavender Honey Latte",
-          "price": 6.73,
-          "description": "Espresso and steamed milk with lavender and honey.",
+          "price": 6.5,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false,
+          "layers": [
+            {
+              "layer": "syrup",
+              "parts": 0.5
+            },
+            {
+              "layer": "espresso",
+              "parts": 1
+            },
+            {
+              "layer": "milk",
+              "parts": 3
+            },
+            {
+              "layer": "foam",
+              "parts": 0.5
+            }
+          ]
+        },
+        {
+          "name": "Hazelnut Brown Sugar Latte",
+          "price": 6.5,
+          "description": "",
           "favorite": false,
           "contains_meat": false,
           "layers": [
@@ -505,57 +648,7 @@
         },
         {
           "name": "Salted Caramel Latte",
-          "price": 6.73,
-          "description": "Espresso and steamed milk with salted caramel.",
-          "favorite": false,
-          "contains_meat": false,
-          "layers": [
-            {
-              "layer": "syrup",
-              "parts": 0.5
-            },
-            {
-              "layer": "espresso",
-              "parts": 1
-            },
-            {
-              "layer": "milk",
-              "parts": 3
-            },
-            {
-              "layer": "foam",
-              "parts": 0.5
-            }
-          ]
-        },
-        {
-          "name": "Vanilla Bean Latte",
-          "price": 6.73,
-          "description": "Espresso and steamed milk with vanilla bean.",
-          "favorite": false,
-          "contains_meat": false,
-          "layers": [
-            {
-              "layer": "syrup",
-              "parts": 0.5
-            },
-            {
-              "layer": "espresso",
-              "parts": 1
-            },
-            {
-              "layer": "milk",
-              "parts": 3
-            },
-            {
-              "layer": "foam",
-              "parts": 0.5
-            }
-          ]
-        },
-        {
-          "name": "Specialty Latte",
-          "price": 6.73,
+          "price": 6.5,
           "description": "",
           "favorite": false,
           "contains_meat": false,
@@ -586,8 +679,8 @@
       "items": [
         {
           "name": "Matcha Latte",
-          "price": 6.21,
-          "description": "",
+          "price": 6.0,
+          "description": "Unsweetened.",
           "favorite": true,
           "contains_meat": false,
           "layers": [
@@ -606,8 +699,50 @@
           ]
         },
         {
+          "name": "Vanilla Matcha Latte",
+          "price": 6.5,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false,
+          "layers": [
+            {
+              "layer": "syrup",
+              "parts": 0.5
+            },
+            {
+              "layer": "matcha",
+              "parts": 1
+            },
+            {
+              "layer": "milk",
+              "parts": 3
+            }
+          ]
+        },
+        {
+          "name": "Lavender Matcha Latte",
+          "price": 6.5,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false,
+          "layers": [
+            {
+              "layer": "syrup",
+              "parts": 0.5
+            },
+            {
+              "layer": "matcha",
+              "parts": 1
+            },
+            {
+              "layer": "milk",
+              "parts": 3
+            }
+          ]
+        },
+        {
           "name": "Strawberry Matcha Latte",
-          "price": 6.73,
+          "price": 6.5,
           "description": "",
           "favorite": false,
           "contains_meat": false,
@@ -623,48 +758,6 @@
             {
               "layer": "matcha",
               "parts": 1
-            }
-          ]
-        },
-        {
-          "name": "Lavender Matcha Latte",
-          "price": 6.73,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false,
-          "layers": [
-            {
-              "layer": "syrup",
-              "parts": 0.5
-            },
-            {
-              "layer": "matcha",
-              "parts": 1
-            },
-            {
-              "layer": "milk",
-              "parts": 3
-            }
-          ]
-        },
-        {
-          "name": "Vanilla Matcha Latte",
-          "price": 6.73,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false,
-          "layers": [
-            {
-              "layer": "syrup",
-              "parts": 0.5
-            },
-            {
-              "layer": "matcha",
-              "parts": 1
-            },
-            {
-              "layer": "milk",
-              "parts": 3
             }
           ]
         }
@@ -912,8 +1005,8 @@
       "items": [
         {
           "name": "Chai Latte",
-          "price": 6.21,
-          "description": "Spiced chai and steamed milk.",
+          "price": 6.0,
+          "description": "House-made. Unsweetened. Spiced chai and steamed milk.",
           "favorite": false,
           "contains_meat": false,
           "layers": [
@@ -932,9 +1025,16 @@
           ]
         },
         {
+          "name": "Hot Tea",
+          "price": 4.0,
+          "description": "Check our selection on display.",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
           "name": "London Fog",
-          "price": 5.43,
-          "description": "Earl grey, vanilla and steamed milk.",
+          "price": 5.25,
+          "description": "Earl grey and steamed milk. Add vanilla or lavender 0.75.",
           "favorite": false,
           "contains_meat": false,
           "layers": [
@@ -958,7 +1058,7 @@
         },
         {
           "name": "Hot Chocolate",
-          "price": 5.18,
+          "price": 5.0,
           "description": "",
           "favorite": false,
           "contains_meat": false,
@@ -976,105 +1076,77 @@
               "parts": 0.5
             }
           ]
-        },
-        {
-          "name": "Steamer",
-          "price": 3.36,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false,
-          "layers": [
-            {
-              "layer": "syrup",
-              "parts": 0.3
-            },
-            {
-              "layer": "milk",
-              "parts": 3
-            },
-            {
-              "layer": "foam",
-              "parts": 1
-            }
-          ]
-        }
-      ],
-      "compact": false
-    },
-    {
-      "category": "Teas",
-      "items": [
-        {
-          "name": "Black Tea",
-          "price": 4.14,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false
-        },
-        {
-          "name": "Green Tea",
-          "price": 4.14,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false
-        },
-        {
-          "name": "Herbal Tea",
-          "price": 4.14,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false
         }
       ],
       "compact": false
     },
     {
       "category": "Bottled & cans",
-      "compact": true,
       "items": [
         {
           "name": "Kombucha",
-          "price": 6.21,
+          "price": 6.0,
           "description": "",
           "favorite": false,
           "contains_meat": false
         },
         {
-          "name": "Healthy Soda",
-          "price": 5.69,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false
-        },
-        {
-          "name": "Orange Juice",
-          "price": 4.14,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false
-        },
-        {
-          "name": "Flavored Pellegrino",
-          "price": 3.93,
-          "description": "",
-          "favorite": false,
-          "contains_meat": false
-        },
-        {
-          "name": "Regular Pellegrino",
-          "price": 2.9,
+          "name": "Cold-Pressed Orange Juice",
+          "price": 4.5,
           "description": "",
           "favorite": false,
           "contains_meat": false
         },
         {
           "name": "Fiji Water",
-          "price": 2.74,
+          "price": 2.8,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
+          "name": "San Pellegrino",
+          "price": 3.1,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
+          "name": "Flavored San Pellegrino",
+          "price": 3.5,
           "description": "",
           "favorite": false,
           "contains_meat": false
         }
-      ]
+      ],
+      "compact": true
+    },
+    {
+      "category": "Add-ons",
+      "items": [
+        {
+          "name": "Add any syrup",
+          "price": 0.75,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
+          "name": "Oat or almond milk",
+          "price": 1.0,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false
+        },
+        {
+          "name": "Add cold foam to any iced drink",
+          "price": 0.75,
+          "description": "",
+          "favorite": false,
+          "contains_meat": false
+        }
+      ],
+      "compact": true
     }
   ]
 }
