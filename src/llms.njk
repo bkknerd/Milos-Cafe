@@ -29,7 +29,7 @@ eleventyExcludeFromCollections: true
 Prices on the menu are cash prices.
 {% for tab in [menu.food, menu.drinks] %}{% for c in tab %}
 ### {{ c.category | safe }}
-{% for i in c.items %}- {{ i.name | safe }}{% if i.price %} (${{ i.price | fixed2 }}){% endif %}{% if i.vegan %} [vegan]{% endif %}{% if i.gluten_free %} [gluten free]{% endif %}{% if i.description %}: {{ i.description | safe }}{% endif %}
+{% for i in c.items %}- {{ i.name | safe }}{% if i.price %} (${{ i.price | fixed2 }}){% endif %}{% if i.vegetarian %} [vegetarian]{% endif %}{% if i.vegan %} [vegan]{% endif %}{% if i.gluten_free %} [gluten free]{% endif %}{% if i.description %}: {{ i.description | safe }}{% endif %}
 {% endfor %}{% endfor %}{% endfor %}
 {% if press.enabled %}## Press coverage
 {% for i in press.items %}- {{ i.outlet | safe }}: {{ i.title | safe }}{% if i.date %} ({{ i.date }}){% endif %}: {{ i.url }}

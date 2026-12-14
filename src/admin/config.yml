@@ -569,6 +569,11 @@ collections:
           label: Contains meat (hidden by the Meat-free filter)
           widget: boolean
           default: false
+        - name: vegetarian
+          label: Vegetarian (shows a V badge)
+          widget: boolean
+          default: false
+          required: false
         - name: vegan
           label: Vegan (shows a VG badge)
           widget: boolean
@@ -673,6 +678,11 @@ collections:
           label: Contains meat (hidden by the Meat-free filter)
           widget: boolean
           default: false
+        - name: vegetarian
+          label: Vegetarian (shows a V badge)
+          widget: boolean
+          default: false
+          required: false
         - name: vegan
           label: Vegan (shows a VG badge)
           widget: boolean

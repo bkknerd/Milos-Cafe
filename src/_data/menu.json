@@ -41,21 +41,24 @@
           "price": 9.99,
           "description": "Vanilla yogurt, banana, berries, granola, honey, crushed pistachio.",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "Acai Bowl",
           "price": 14.5,
           "description": "Acai, banana, berries, granola, honey, crushed pistachio.",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "Avocado Toast",
           "price": 9.5,
           "description": "Focaccia toast, avocado, house salad. Add egg 2.50 or smoked salmon 4.00.",
           "favorite": true,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "Prosciutto & Egg Toast",
@@ -69,14 +72,16 @@
           "price": 11.99,
           "description": "Focaccia, eggs, goat cheese, olives, house salad.",
           "favorite": true,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "Tim’s French Toast",
           "price": 14.0,
           "description": "Brioche, berries, vanilla mascarpone, caramel. Add gelato 2.00.",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "Ham, Egg & Cheese Croissant",
@@ -187,14 +192,16 @@
           "price": 15.99,
           "description": "Spinach, sundried tomatoes, cherry tomatoes, kalamata olives, feta, yogurt sauce.",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "Mushroom & Leeks",
           "price": 15.5,
           "description": "Sauteed mushrooms, leeks, creamy sauce, parmesan. Add chicken 4.00 or egg 2.50.",
           "favorite": true,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "Chicken & Creamy Brie",
@@ -221,21 +228,24 @@
           "price": 13.0,
           "description": "Vanilla mascarpone, salted caramel, streusel.",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "Blueberry Cream Cheese",
           "price": 15.0,
           "description": "Blueberries, cream cheese, blueberry sauce drizzle.",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "Strawberry Matcha",
           "price": 15.0,
           "description": "Vanilla mascarpone, strawberries, honey, crushed pistachios.",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         }
       ],
       "compact": false
@@ -262,7 +272,8 @@
           "price": 16.99,
           "description": "Spring mix, cherry tomatoes, strawberries, walnuts, balsamic dressing. Add avocado 2.50, chicken 4.00 or boiled egg 2.25.",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         }
       ],
       "compact": false
@@ -275,7 +286,8 @@
           "price": 4.5,
           "description": "",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "Scrambled Eggs",
@@ -291,6 +303,7 @@
           "description": "",
           "favorite": false,
           "contains_meat": false,
+          "vegetarian": true,
           "gluten_free": true
         },
         {
@@ -298,14 +311,16 @@
           "price": 4.0,
           "description": "",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         },
         {
           "name": "House Made Hummus",
           "price": 7.0,
           "description": "With toasted focaccia.",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegetarian": true
         }
       ],
       "compact": false
