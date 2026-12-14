@@ -129,9 +129,10 @@
         {
           "name": "Veggie Focaccia",
           "price": 14.99,
-          "description": "Vegan. Roasted eggplant, zucchini, peppers, arugula, sun-dried tomatoes, olives, homemade hummus, vegan mayo.",
+          "description": "Roasted eggplant, zucchini, peppers, arugula, sun-dried tomatoes, olives, homemade hummus, vegan mayo.",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "vegan": true
         },
         {
           "name": "Mortadella Focaccia",
@@ -279,16 +280,18 @@
         {
           "name": "Scrambled Eggs",
           "price": 4.0,
-          "description": "Gluten free.",
+          "description": "",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "gluten_free": true
         },
         {
           "name": "Fruit Cup",
           "price": 5.99,
-          "description": "Gluten free.",
+          "description": "",
           "favorite": false,
-          "contains_meat": false
+          "contains_meat": false,
+          "gluten_free": true
         },
         {
           "name": "Toasted Focaccia with Butter & Jam",

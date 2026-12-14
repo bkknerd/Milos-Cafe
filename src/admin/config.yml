@@ -569,6 +569,16 @@ collections:
           label: Contains meat (hidden by the Meat-free filter)
           widget: boolean
           default: false
+        - name: vegan
+          label: Vegan (shows a VG badge)
+          widget: boolean
+          default: false
+          required: false
+        - name: gluten_free
+          label: Gluten free (shows a GF badge)
+          widget: boolean
+          default: false
+          required: false
         - name: layers
           label: Drink layers (cup graphic)
           widget: list
@@ -663,6 +673,16 @@ collections:
           label: Contains meat (hidden by the Meat-free filter)
           widget: boolean
           default: false
+        - name: vegan
+          label: Vegan (shows a VG badge)
+          widget: boolean
+          default: false
+          required: false
+        - name: gluten_free
+          label: Gluten free (shows a GF badge)
+          widget: boolean
+          default: false
+          required: false
         - name: layers
           label: Drink layers (cup graphic)
           widget: list
